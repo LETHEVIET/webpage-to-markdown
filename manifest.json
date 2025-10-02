@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown Converter",
+  "version": "1.0",
+  "description": "Convert any webpage to markdown using into.md",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://into.md/*"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icon-16x16.png",
+      "48": "icon-48x48.png",
+      "128": "icon-128x128.png"
+    },
+    "default_title": "Convert to Markdown"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon-16x16.png",
+    "48": "icon-48x48.png",
+    "128": "icon-128x128.png"
+  }
+}
